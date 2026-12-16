@@ -1,1 +1,115 @@
-[]
+[
+ {
+  "date": "2026-12-16",
+  "title": "Morning Dispatch",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "State of siege widened; Congress votes Thursday",
+      "text": "President Arévalo's Decreto Gubernativo 9-2026 extends the state of siege in Izabal and Zacapa for 30 days and adds Escuintla plus Ixchiguán and Tajumulco (San Marcos). It allows warrantless searches where wanted suspects or weapons are believed present, and limits on gatherings and movement; parties, campaigning and religious events are carved out. Congress sits Thu 17 Dec at 10:00 to ratify, modify or reject it; the first decree passed 17 Nov with 148 votes.",
+      "why": "Prensa Libre counts 163 days of states of exception in 2026; analysts argue they buy time rather than amount to a security strategy.",
+      "url": "https://www.infobae.com/guatemala/2026/12/15/guatemala-publica-el-decreto-de-ampliacion-del-estado-de-sitio-y-el-congreso-lo-discutira-el-jueves/"
+     },
+     {
+      "by": "Orson",
+      "h": "Budget 2027: the veto clock",
+      "text": "Arévalo has called Congress's 2027 budget (Decreto 32-2026) a 'piñata electorera' and is preparing a veto. ICEFI (Central American Institute for Fiscal Studies) urges a reasoned veto and Constitutional Court challenges if Congress overrides: it reads nearly Q20 bn cut from ministries while a similar sum flows to departmental development councils (CODEDE) in an election year, plus 97 unrequested public works. The Health Ministry warns its expansion plans take the hit.",
+      "why": "Health, nutrition and roads absorb the cuts; the fight runs into January.",
+      "url": "https://lahora.gt/lh-economia/esmith/2026/12/16/icefi-pide-veto-fundamentado-al-presupuesto-2027-y-llevarlo-a-la-cc-si-el-congreso-insiste-now/"
+     },
+     {
+      "by": "Orson",
+      "h": "New anti-laundering law has teeth",
+      "text": "The Superintendency of Banks has already sent 58 financial-intelligence reports to the Public Prosecutor under the new Ley Antilavado, which lets it analyse without waiting for suspicious-transaction reports.",
+      "url": "https://www.prensalibre.com/economia/ley-antilavado-en-guatemala-sib-traslada-58-informes-de-inteligencia-financiera-al-ministerio-publico/"
+     },
+     {
+      "by": "Marvin",
+      "h": "Protesters acquitted over 2020 budget-protest graffiti",
+      "text": "Judge Bélgica Anabella Deras Román (Fifth Criminal Sentencing Court) acquitted Nanci Sinto and Dulce Archila; prosecutors failed to establish damage to cultural property.",
+      "why": "A significant freedom-of-expression ruling; the judge distinguished peaceful protest from violence committed by others.",
+      "url": "https://www.prensalibre.com/guatemala/justicia/jueza-descarta-responsabilidad-penal-de-dulce-archila-y-nanci-sinto-por-pintas-en-el-congreso/"
+     },
+     {
+      "by": "Marvin",
+      "h": "Police body cameras head to tender",
+      "text": "Interior Ministry technology vice-minister Karen Ortiz reported finished technical specifications for National Civil Police body cameras; tendering is expected in early January, not deployment.",
+      "why": "Potential gains for police accountability and evidence collection.",
+      "url": "https://www.prensalibre.com/guatemala/comunitario/gobernacion-concluye-bases-tecnicas-para-adquirir-camaras-corporales-para-agentes-de-la-pnc-breaking/"
+     },
+     {
+      "by": "Marvin",
+      "h": "Tax administration modernizes",
+      "text": "The SAT announced card payments, expanded electronic invoice-financing tools and a taxpayer/customs-user rights office.",
+      "why": "Potentially lower compliance costs and better access to working capital; implementation will decide the benefit.",
+      "url": "https://agn.gt/sat-incorpora-nuevas-herramientas-para-facilitar-tramites-tributarios"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Marvin",
+      "h": "Carney, Lula and Sheinbaum launch an Americas partnership",
+      "text": "A trilateral cooperation framework covering trade, critical minerals, food security, climate, organized crime and democratic rights; officials draft a work plan before a 2027 leaders' meeting.",
+      "why": "A new channel for Canadian regional engagement, emphasizing civilian-led security cooperation and human rights, not a trade treaty.",
+      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/statement-prime-minister-carney-president-lula-and-president-sheinbaum"
+     },
+     {
+      "by": "Marvin",
+      "h": "Canada–Brazil trade negotiations launched",
+      "text": "Accelerated bilateral talks, seeking a clause letting other Mercosur members join later.",
+      "why": "Concrete trade diversification; market access not yet agreed.",
+      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/joint-statement-launch-negotiations-trade-agreement-between-canada-and"
+     },
+     {
+      "by": "Orson",
+      "h": "North Star, week one: the reviews",
+      "text": "GAC says North Star aligns international assistance with broader foreign-policy objectives. Critics note the Feminist International Assistance Policy has been archived and goes unmentioned, assistance sits last of six lines of effort with no targets, following a $2.7 bn cut to the International Assistance Envelope; 90+ organizations want clarity. IRC Canada's 2027 Watchlist tells Ottawa where humanitarian money buys influence.",
+      "url": "https://theconversation.com/canadas-new-foreign-policy-drops-more-than-just-the-feminist-label-it-lacks-any-feminist-substance-299065"
+     },
+     {
+      "by": "Orson",
+      "h": "Carney at the Miami G20: no bad deal",
+      "text": "Canada won't sign a US deal that protects American auto production at Canada's expense; Washington threatens a 50% tariff on Canadian vehicles and parts from 1 January; steel and aluminium unresolved.",
+      "url": "https://antigua.news/2026/12/15/carney-canada-us-trade-deal-auto-tariffs-g20"
+     },
+     {
+      "by": "Orson",
+      "h": "Canada–India: talks concluded",
+      "text": "During Modi's visit, the first by an Indian PM since 2015, the two concluded a CEPA cutting tariffs on 95%+ of trade, to be signed in 2027 (target C$70 bn by 2030), plus security, defence and migration arrangements.",
+      "url": "https://www.aa.com.tr/en/americas/canada-india-conclude-free-trade-talks-to-cut-tariffs-on-over-95-of-trade/4157155"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Marvin",
+      "h": "Haiti: three Salvadoran soldiers killed",
+      "text": "El Salvador's armed forces reported three soldiers killed and two wounded in an anti-gang operation.",
+      "why": "Underscores the risks facing regional security deployments in Haiti, a major Canadian diplomatic priority.",
+      "url": "https://www.prensalibre.com/internacional/tres-soldados-salvadorenos-mueren-en-haiti-durante-operaciones-contra-pandillas-y-crece-el-saldo-de-bajas-militares/"
+     },
+     {
+      "by": "Orson",
+      "h": "Venezuela: mass pardon",
+      "text": "Acting president Delcy Rodríguez pardoned about 1,200 people prosecuted over political unrest; Marco Rubio called it a step toward reconciliation ahead of expected 2027 elections. Foro Penal has no list yet.",
+      "url": "https://www.intellinews.com/venezuelas-mass-pardon-outpaces-its-stalled-transition/"
+     },
+     {
+      "by": "Orson",
+      "h": "Colombia: armed groups doubled",
+      "text": "Membership of armed and criminal organizations nearly doubled to about 30,000 between December 2022 and July 2026.",
+      "url": "https://www.intellinews.com/colombias-armed-group-membership-nearly-doubles-to-30000/"
+     }
+    ]
+   }
+  ]
+ }
+]
