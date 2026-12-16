@@ -50,6 +50,30 @@
     ]
    },
    {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Marvin",
+      "h": "Haiti: three Salvadoran soldiers killed",
+      "text": "El Salvador's armed forces reported three soldiers killed and two wounded in an anti-gang operation.",
+      "why": "Underscores the risks facing regional security deployments in Haiti, a major Canadian diplomatic priority.",
+      "url": "https://www.prensalibre.com/internacional/tres-soldados-salvadorenos-mueren-en-haiti-durante-operaciones-contra-pandillas-y-crece-el-saldo-de-bajas-militares/"
+     },
+     {
+      "by": "Orson",
+      "h": "Venezuela: mass pardon",
+      "text": "Acting president Delcy Rodríguez pardoned about 1,200 people prosecuted over political unrest; Marco Rubio called it a step toward reconciliation ahead of expected 2027 elections. Foro Penal has no list yet.",
+      "url": "https://www.intellinews.com/venezuelas-mass-pardon-outpaces-its-stalled-transition/"
+     },
+     {
+      "by": "Orson",
+      "h": "Colombia: armed groups doubled",
+      "text": "Membership of armed and criminal organizations nearly doubled to about 30,000 between December 2022 and July 2026.",
+      "url": "https://www.intellinews.com/colombias-armed-group-membership-nearly-doubles-to-30000/"
+     }
+    ]
+   },
+   {
     "name": "🍁 Canada / Global Affairs",
     "items": [
      {
@@ -83,30 +107,6 @@
       "h": "Canada–India: talks concluded",
       "text": "During Modi's visit, the first by an Indian PM since 2015, the two concluded a CEPA cutting tariffs on 95%+ of trade, to be signed in 2027 (target C$70 bn by 2030), plus security, defence and migration arrangements.",
       "url": "https://www.aa.com.tr/en/americas/canada-india-conclude-free-trade-talks-to-cut-tariffs-on-over-95-of-trade/4157155"
-     }
-    ]
-   },
-   {
-    "name": "🌎 Region",
-    "items": [
-     {
-      "by": "Marvin",
-      "h": "Haiti: three Salvadoran soldiers killed",
-      "text": "El Salvador's armed forces reported three soldiers killed and two wounded in an anti-gang operation.",
-      "why": "Underscores the risks facing regional security deployments in Haiti, a major Canadian diplomatic priority.",
-      "url": "https://www.prensalibre.com/internacional/tres-soldados-salvadorenos-mueren-en-haiti-durante-operaciones-contra-pandillas-y-crece-el-saldo-de-bajas-militares/"
-     },
-     {
-      "by": "Orson",
-      "h": "Venezuela: mass pardon",
-      "text": "Acting president Delcy Rodríguez pardoned about 1,200 people prosecuted over political unrest; Marco Rubio called it a step toward reconciliation ahead of expected 2027 elections. Foro Penal has no list yet.",
-      "url": "https://www.intellinews.com/venezuelas-mass-pardon-outpaces-its-stalled-transition/"
-     },
-     {
-      "by": "Orson",
-      "h": "Colombia: armed groups doubled",
-      "text": "Membership of armed and criminal organizations nearly doubled to about 30,000 between December 2022 and July 2026.",
-      "url": "https://www.intellinews.com/colombias-armed-group-membership-nearly-doubles-to-30000/"
      }
     ]
    }
