@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "Morning Dispatch",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Constitutional Court freezes the Cybersecurity Law",
+      "text": "A day before it took effect, the Corte de Constitucionalidad (4–1; president Anabella Morfín dissenting) granted a provisional amparo against Decree 26-2026, the Ley Marco de Ciberseguridad. Challengers, lawyer Nadia Castellanos and deputy Ronald Portillo (Vamos), objected to its fast-track single-debate passage on 3 Nov and to articles compelling companies to share data with a new presidential cybersecurity council (Conciber) and letting judges order data seizures.",
+      "why": "The executive, the Interior Ministry and Congress must hold off until a ruling on the merits; the fast-track argument is now being turned against the governing coalition.",
+      "url": "https://www.prensalibre.com/guatemala/politica/ley-de-ciberseguridad-queda-suspendida-estas-son-las-razones-por-las-que-la-cc-detuvo-su-entrada-en-vigor/"
+     },
+     {
+      "by": "Orson",
+      "h": "State of siege: Congress votes today",
+      "text": "All 160 deputies were called to an extraordinary session at 10:00 on Thu 17 Dec to ratify, amend or reject Acuerdo Gubernativo 9-2026 extending the state of siege. Deputies signal support while questioning results so far.",
+      "why": "Decides the curfew and security map going into January.",
+      "url": "https://www.chapintv.com/noticia/congreso-sesionara-el-17-de-diciembre-para-conocer-el-estado-de-sitio-en-cinco-territorios/"
+     },
+     {
+      "by": "Orson",
+      "h": "Budget 2027: Arévalo says he will veto",
+      "text": "Congress approved a Q172.4 bn budget for 2027 by fast-track. The Finance Ministry says 80% of the cuts fall on ministries and secretariats while the departmental development councils (CODEDEs) were rewarded. ICEFI (Central American Institute for Fiscal Studies) backs a reasoned veto and a Constitutional Court challenge if Congress overrides.",
+      "why": "If the veto stands without a new budget, the 2026 budget rolls over into an election run-up year.",
+      "url": "https://x.com/MinfinGT/status/2133394849592160375"
+     },
+     {
+      "by": "Orson",
+      "h": "Minimum wage 2027 goes to the president",
+      "text": "With no worker–employer consensus, Arévalo sets it. The Labour Ministry proposes +4% to +7%, differentiated by region and sector (about Q160–280 a month more for non-agricultural work).",
+      "why": "Sets labour costs across agriculture, maquila and services for 2027.",
+      "url": "https://www.prensalibre.com/economia/salario-minimo-2027-queda-en-manos-de-arevalo-tras-falta-de-consenso-entre-trabajadores-y-empleadores-breaking/"
+     },
+     {
+      "by": "Orson",
+      "h": "Women's prison director murdered",
+      "text": "Crisman Rubenia Monzón Pérez, director of the Santa Teresa women's prison, was shot by two men on a motorcycle in Jutiapa on Tue 15 Dec, her day off: the latest in a 2026 string of attacks on prison commanders and guards.",
+      "why": "Shows the reach of prison-based criminal groups that the state of siege targets.",
+      "url": "https://republica.com/actualidad/otro-crimen-golpea-la-cupula-del-sistema-penitenciario-2026121612370"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Brazil refuses to sign the G20 Doral Declaration",
+      "text": "Every other attending member, China included, signed the White House text, with the EU, African Union and 17 guests. Itamaraty says Brazil wasn't consulted. The text is silent on climate and the energy transition; Brasília points to its new framework with Mexico and Canada.",
+      "why": "A visible split in the hemisphere's largest economies.",
+      "url": "https://www.latintimes.com/brazil-rejects-g20-doral-declaration-concerns-602847"
+     },
+     {
+      "by": "Orson",
+      "h": "Haiti: Carrefour offensive unravels",
+      "text": "At least 30,000 people have fled Carrefour since 30 Nov, some by sea, joining up to 1.5 million internally displaced (UN estimates). Salvadoran troops, the UN-backed force and a private security firm are involved.",
+      "why": "Displacement and regional troop commitments keep rising.",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html"
+     },
+     {
+      "by": "Orson",
+      "h": "Costa Rica: 3,000 banana workers laid off",
+      "text": "Del Monte closed 11 farms on the Caribbean side; President Laura Fernández announced four emergency measures.",
+      "why": "A signal of pressure on Central American export agriculture.",
+      "url": "https://crhoy.com/nacionales/gobierno-toma-estas-cuatro-medidas-luego-de-los-3-000-despidos-en-del-monte/"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "North Star: development groups weigh in",
+      "text": "Relief and development organizations welcome the stress on partnership but worry trade and military security crowd out aid, poverty reduction and peacebuilding, note the defence–humanitarian funding gap, and say Africa and Latin America look deprioritized.",
+      "why": "Still no standalone international assistance policy.",
+      "url": "https://www.canadianaffairs.news/2026/12/17/aid-groups-welcome-canadas-new-foreign-policy-but-raise-concerns/"
+     },
+     {
+      "by": "Orson",
+      "h": "South Africa asks for Canada–AU trade talks",
+      "text": "High Commissioner Rieaz Shaik says launching free-trade talks with the African Union would show Ottawa takes the continent seriously under North Star.",
+      "why": "An early test of how North Star treats Africa.",
+      "url": "https://canadaafrica.ca/blogs/daily-news-summary/canada-africa-daily-news-2026-12-16"
+     },
+     {
+      "by": "Orson",
+      "h": "Carney's year-end remarks",
+      "text": "As Parliament rose, Carney said 'the world is undergoing a rupture', citing tariffs from Canada's largest trading partner, trade diversification (India, ASEAN), a Net-Zero Action Agenda and internal-trade barriers.",
+      "why": "The framing for 2027.",
+      "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/16/prime-minister-carney-delivers-remarks-following-conclusion-fall-sitting"
+     },
+     {
+      "by": "Orson",
+      "h": "Canada–Singapore supply-chain statement",
+      "text": "Carney and PM Lawrence Wong committed to avoid unjustified trade barriers on essential goods (Canada: agri-food and seafood; Singapore: pharmaceuticals). A fireside chat follows Thu 17 Dec at the Asia Pacific Foundation.",
+      "why": "Another piece of the diversification push.",
+      "url": "https://www.pm.gc.ca/en/news/statements/2026/12/16/joint-statement-prime-minister-carney-and-prime-minister-wong"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "title": "Morning Dispatch",
   "sections": [
