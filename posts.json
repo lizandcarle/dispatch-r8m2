@@ -1,5 +1,82 @@
 [
  {
+  "date": "2026-12-18",
+  "title": "Morning Dispatch",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "State of siege renewed and widened",
+      "text": "Congress approved Decree 33-2026 (107 votes): 30 more days in Zacapa and Izabal, extended to Escuintla and to Ixchiguán and Tajumulco (San Marcos). Searches without a court order allowed; Congress amended the text so licensed carrying of firearms continues and added prison-control measures.",
+      "why": "Guatemala has now spent 163 days under states of exception in 2026; analysts question the results.",
+      "url": "https://www.prensalibre.com/guatemala/justicia/congreso-ratifica-prorroga-del-estado-de-sitio-en-zacapa-e-izabal-y-su-ampliacion-a-escuintla-y-dos-municipios-de-san-marcos-breaking/"
+     },
+     {
+      "by": "Orson",
+      "h": "Budget veto made official",
+      "text": "President Arévalo, in Council of Ministers, vetoed Decree 32-2026 (2027 budget, Q172 bn) by Acuerdo Gubernativo 206-2026, citing allocations to bodies without tax numbers, overestimated revenue from uncosted fuel exemptions, and cuts to health, education and emergency services. Congress takes it up around 14–15 January.",
+      "why": "If Congress neither overrides nor re-passes, the 2026 budget rolls over.",
+      "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/presidente-arevalo-veta-el-presupuesto-de-2027/"
+     },
+     {
+      "by": "Orson",
+      "h": "Minimum wage decision imminent",
+      "text": "Labour Minister Miriam Roquel says the President will set the 2027 minimum wage in the coming days; regional differentiation stays, proposal +4% to +7%.",
+      "why": "Sets labour costs for 2027.",
+      "url": "https://www.prensalibre.com/economia/salario-minimo-2027-queda-en-manos-de-arevalo-tras-falta-de-consenso-entre-trabajadores-y-empleadores-breaking/"
+     },
+     {
+      "by": "Orson",
+      "h": "725 kg of cocaine bound for Guatemala seized in Costa Rica",
+      "text": "Costa Rican authorities found the cocaine hidden in containers destined for Guatemala and Belgium.",
+      "why": "The Caribbean trafficking route still runs through Guatemala.",
+      "url": "https://www.swissinfo.ch/spa/decomisan-en-costa-rica-725-kilos-de-coca%C3%ADna-con-destino-a-guatemala-y-b%C3%A9lgica/92564264"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Colombia breaks with Cuba and Nicaragua",
+      "text": "President Abelardo de la Espriella severed diplomatic ties on 14 Dec, joining a regional drift away from Havana (Costa Rica, Ecuador, Dominican Republic) and sharpened by Colombia's maritime dispute with Managua.",
+      "why": "Signals consolidation of the US-led Shield of the Americas bloc.",
+      "url": "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest/"
+     },
+     {
+      "by": "Orson",
+      "h": "ICC unseals first Venezuela arrest warrants",
+      "text": "Crimes against humanity (imprisonment, torture, rape, persecution) charged against Alexander Granko Arteaga (military counter-intelligence, DGCIM) and Iván Hernández Dala. Venezuela's withdrawal from the Rome Statute does not affect the case.",
+      "why": "The first concrete step in the Venezuela I situation.",
+      "url": "https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Carney: prepare for cyber disruption",
+      "text": "Canada published an updated digital-disruption checklist (password managers, multi-factor authentication, paper records, some cash, 72 hours of supplies). The Canadian Centre for Cyber Security calls harm from state-backed cyber activity 'very likely' within two years. Backdrop: the November Global Affairs Canada breach (up to 125,000 documents, 4,600 people and entities).",
+      "why": "Resilience framed as routine emergency planning.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
+     },
+     {
+      "by": "Orson",
+      "h": "Canada–Singapore Economic Partnership Framework",
+      "text": "Signed during PM Lawrence Wong's visit, the first by a Singaporean PM since 1995: six areas including technology, energy and supply chains, a modernized tax treaty and a nuclear cooperation agreement.",
+      "why": "Another piece of the trade-diversification push.",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/17/prime-minister-carney-launches-economic-partnership-framework"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "title": "Morning Dispatch",
   "sections": [
