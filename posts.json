@@ -1,5 +1,82 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Morning Dispatch",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Budget veto: Constitutional Court must weigh in first",
+      "text": "The veto of the 2027 budget (Decree 32-2026, Q172 bn) is official as of 18 December. The Constitutional Court (CC) must give its mandatory opinion before Congress reconsiders. President Arévalo says the State runs normally from 1 January on the rolled-over 2026 budget (salaries, pensions, health, education) and announced Q1.681 bn for the electoral tribunal (TSE) for the 2027 elections.",
+      "why": "An election year that starts on a rollover budget; new spending waits for Congress in mid-January.",
+      "url": "https://agn.gt/presidente-reafirma-que-el-estado-funcionara-con-normalidad-desde-el-primer-dia-del-2027-tras-veto-al-presupuesto"
+     },
+     {
+      "by": "Orson",
+      "h": "Social Development minister Abelardo Pinto resigns",
+      "text": "Pinto left the Social Development Ministry (MIDES), effective 18 December, eight days before the deadline for ministers with presidential ambitions to resign ahead of the June 2027 elections. Eduardo José España Urrutia replaces him. A deputy has filed a criminal complaint against Pinto.",
+      "why": "The first cabinet departure of the 2027 campaign.",
+      "url": "https://www.prensalibre.com/guatemala/politica/abelardo-pinto-renuncia-al-mides-a-un-mes-de-la-convocatoria-a-las-elecciones-generales-del-2027-breaking/"
+     },
+     {
+      "by": "Orson",
+      "h": "EU renews sanctions on Consuelo Porras and others to 2028",
+      "text": "The EU Council extended to 13 January 2028 the travel bans and asset freezes on former Attorney General María Consuelo Porras, three ex-prosecutors, two judges and the Fundación contra el Terrorismo (eight people, one organization), in place since 2024 for undermining democracy and the 2023 transfer of power.",
+      "why": "European pressure holds as the 2027 campaign begins.",
+      "url": "https://epinvestiga.com/actualidad/union-europea-renueva-hasta-2028-sanciones-contra-consuelo-porras-y-otros-ocho-guatemaltecos/"
+     },
+     {
+      "by": "Orson",
+      "h": "US ends Family Reunification Parole for Guatemala and six others",
+      "text": "The US Department of Homeland Security terminated Family Reunification Parole for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras, effective 11 December (Federal Register notice).",
+      "why": "Another legal migration pathway closed.",
+      "url": "https://www.instagram.com/p/DhGx2vkDtcX/"
+     },
+     {
+      "by": "Orson",
+      "h": "Mass food poisoning in Gualán, Zacapa",
+      "text": "About 170 children fell ill after an NGO-organised lunch in Los Limones; Health Minister Joaquín Barnoya says two bacteria are under investigation (135 treated in earlier reports).",
+      "why": "",
+      "url": "https://crnnoticias.com/revision-intoxicacion-en-gualan-303616-no-publicar/"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Venezuela: pardon list published, 238 released",
+      "text": "Acting president Delcy Rodríguez's government published 1,007 pardoned names in the Gaceta Oficial; Foro Penal counts 238 political prisoners actually released between 14 and 18 December, with more expected.",
+      "why": "The gap between the list and the releases is the thing to watch.",
+      "url": "https://foropenal.com/articulo/foro-penal-cifra-en-238-los-presos-politicos-liberados-en-venezuela-tras-el-indulto"
+     },
+     {
+      "by": "Orson",
+      "h": "Nicaragua: Ortega unseen for 39 days",
+      "text": "Daniel Ortega has not appeared in public since 9 November; simultaneous cancellations revived speculation about his health.",
+      "why": "Any succession (co-president Rosario Murillo) would ripple through Central America.",
+      "url": "https://www.infobae.com/"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "25% surtax on goods containing Russian steel and aluminum",
+      "text": "Finance Canada applies a 25% surtax on certain steel and aluminum imports containing steel melted and poured, or aluminum smelted and cast, in Russia, based on where the metal was made rather than where the good ships from.",
+      "why": "Closes a route for Russian metal re-processed in third countries.",
+      "url": "https://www.reuters.com/markets/commodities/canada-slaps-tariff-some-imports-containing-russian-steel-aluminum-2026-12-18/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "title": "Morning Dispatch",
   "sections": [
