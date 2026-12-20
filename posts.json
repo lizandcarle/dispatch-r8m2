@@ -1,5 +1,82 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "Morning Dispatch",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Arévalo makes his case for the budget veto",
+      "text": "At La Ronda, the president said the vetoed 2027 budget left a Q496m gap between revenue and spending, cut the employer IGSS contribution without an actuarial study, and dropped legally mandated road, culture and climate-change funds. Article 171(b) carries the 2026 budget into January. The TSE gets Q1.68bn from this year's unspent funds before 31 Dec, and the veto goes to Congress when sessions resume in January.",
+      "why": "Sets the fiscal baseline for an election year.",
+      "url": "https://www.infobae.com/guatemala/2026/12/19/el-presidente-arevalo-defiende-el-veto-presupuestario-y-garantiza-la-continuidad-estatal-desde-enero/"
+     },
+     {
+      "by": "Orson",
+      "h": "State of siege at 30 days: 425 arrests, Operation Tridente",
+      "text": "Authorities report 425 arrests in Zacapa and Izabal between 15 Nov and 14 Dec, and have launched Operation Tridente.",
+      "why": "First measurable results of the extended siege.",
+      "url": "https://www.infobae.com/guatemala/2026/12/19/el-presidente-arevalo-defiende-el-veto-presupuestario-y-garantiza-la-continuidad-estatal-desde-enero/"
+     },
+     {
+      "by": "Orson",
+      "h": "Lacandón: report of eight dead under investigation",
+      "text": "Separately from the three men killed in an ambush, the government is checking a report of eight dead at a finca in the Sierra del Lacandón. Identities, numbers and circumstances are not yet confirmed.",
+      "why": "Petén border violence is rising.",
+      "url": "https://www.infobae.com/guatemala/2026/12/19/el-presidente-arevalo-defiende-el-veto-presupuestario-y-garantiza-la-continuidad-estatal-desde-enero/"
+     },
+     {
+      "by": "Orson",
+      "h": "Mingob plans election security; Villeda's year in review",
+      "text": "The Interior Ministry is preparing a security strategy for the 2027 general elections. Minister Villeda says homicides fell, rose again mid-year and are now falling again, and he is asking for more police resources.",
+      "why": "Security sets the tone for the electoral calendar.",
+      "url": "https://agn.gt/villeda-expone-avances-y-retos-de-seguridad"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Mexico: Zapatistas march with searching mothers",
+      "text": "About 1,550 EZLN members joined collectives of mothers of the disappeared in Mexico City on Saturday. More than 130,000 people are officially listed as missing.",
+      "why": "A rare convergence of two major social movements.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared"
+     },
+     {
+      "by": "Orson",
+      "h": "El Salvador: prisoners buried in mass graves",
+      "text": "An AFP investigation found that prisoners held under the state of exception were buried in mass graves without their families being told.",
+      "why": "Adds to scrutiny of the regional security model.",
+      "url": "https://www.elvocero.net/articulo/bukele-enterro-a-presos-en-fosas-comunes-sin-informar-a-sus-familias-revela-investigacion-de-afp"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Carney: NATO and multilateralism are Canada's 'core ally'",
+      "text": "In a year-end interview with Global National: \"we look to the NATO partnership and multilateralism as our core ally as opposed to one country... Well, things changed.\"",
+      "why": "The plainest top-level statement of North Star's diversification logic.",
+      "url": "https://canadianinquirer.net/2026/12/19/carney-identifies-nato-as-canadas-core-ally-as-relations-with-u-s-shift/"
+     },
+     {
+      "by": "Orson",
+      "h": "Close to a tariff-relief deal with the US, Carney says",
+      "text": "Talks cover autos, steel and aluminum ahead of the threatened January increases. No agreement has been reached yet.",
+      "why": "The January 1 deadline is close.",
+      "url": "https://za.investing.com/news/economy-news/canada-nearing-tariff-reduction-deal-with-us-carney-says-4636813"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "title": "Morning Dispatch",
   "sections": [
