@@ -1,5 +1,75 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Morning Dispatch",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "A year of attacks on political figures",
+      "text": "Prensa Libre counts at least 12 armed attacks in 2026 on people linked to politics, including the killing of sitting deputy Julio César Portillo Paz (two PNC officers also died), attacks on municipal officials and former candidates. 52 municipalities are flagged as high-risk for electoral conflict; the US condemned the violence and the IACHR urged protection.",
+      "why": "The security backdrop for the 2027 elections.",
+      "url": "https://www.prensalibre.com/guatemala/politica/violencia-contra-figuras-politicas-marca-el-2026-y-enciende-las-alertas-ante-las-elecciones-del-2027-en-guatemala/"
+     },
+     {
+      "by": "Orson",
+      "h": "Elections to be called 22 January; amparo on candidate registration",
+      "text": "The TSE plans to convene the 2027 general elections on 22 January, opening registration on the 23rd. An amparo seeks to curb discretion in candidate registration and warns of drug-trafficking infiltration.",
+      "why": "Registration disputes shaped the 2023 cycle.",
+      "url": "https://www.prensalibre.com/guatemala/politica/elecciones-2027-amparo-busca-evitar-la-discrecionalidad-para-la-futura-inscripcion-de-candidatos/"
+     },
+     {
+      "by": "Orson",
+      "h": "ECLAC: about 1.4 million undocumented Guatemalans in the US",
+      "text": "A new ECLAC migration report ranks Guatemala second after Mexico in undocumented population in the United States.",
+      "why": "Context for remittances and returnee policy.",
+      "url": "https://colombiaone.com/2026/12/20/undocumented-colombian-population-in-the-us-has-tripled-eclac-says/"
+     },
+     {
+      "by": "Orson",
+      "h": "Grenade destroyed in Zacapa",
+      "text": "Police located and destroyed a US-made MK2 fragmentation grenade in Zacapa, one of the departments under the state of siege.",
+      "why": "Arms in the siege zone.",
+      "url": "https://agn.gt/pnc-localiza-y-destruye-artefacto-explosivo-en-zacapa"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Cuba and the US: tension and calls for congressional oversight",
+      "text": "Díaz-Canel says Cuba has reinforced defence preparations; Cuba's UN ambassador says Havana is open to dialogue. US Senator Jack Reed, new chair of Senate Armed Services, says any military action needs Congress.",
+      "why": "A live regional security variable.",
+      "url": "https://cnnespanol.cnn.com/2026/12/20/eeuu/trump-cuba-congreso-democratas-trax"
+     },
+     {
+      "by": "Orson",
+      "h": "US confirms Mark Abreu as ambassador to El Salvador",
+      "text": "The Senate narrowly confirmed the former CIA officer as part of a package of nominees.",
+      "why": "New US interlocutor in the neighbourhood.",
+      "url": "https://www.google.com/search?q=Mark+Abreu+embajador+El+Salvador"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Anand speaks with Israel's new foreign minister",
+      "text": "Minister Anand called Foreign Minister Yair Lapid, said Canada will engage Israel's new government on shared priorities and urge implementation of the peace plan, and cited North Star on the two-state solution. They agreed to meet in Jerusalem.",
+      "why": "North Star language now appearing in readouts.",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-speaks-with-foreign-affairs-minister-of-israel.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "title": "Morning Dispatch",
   "sections": [
