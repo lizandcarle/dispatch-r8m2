@@ -1,5 +1,117 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "Morning Dispatch",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Minimum wage up 6 to 8% for 2027, decided by the President",
+      "text": "In a Monday night message to the nation, President Bernardo Arévalo set the 2027 minimum wage increase at 8% for non-agricultural activities and 6% for agricultural, export and maquila (garment assembly) activities, after the Comisión Nacional del Salario (National Wage Commission) failed to reach consensus. The monthly agricultural wage goes from Q3,791.20 in 2026 to Q4,018.67 in 2027. Business groups warned of effects on production and exports, citing El Niño pressure on agriculture and competition for maquilas.",
+      "why": "Sets labour costs for agrifood and textile value chains in 2027, an election year, and is the government's main pocketbook message heading into the campaign.",
+      "url": "https://www.prensalibre.com/guatemala/politica/arevalo-aumenta-el-salario-minimo-entre-6-y-8-para-el-2027-y-desata-preocupacion-en-el-sector-empresarial-breaking/"
+     },
+     {
+      "by": "Orson",
+      "h": "Arévalo warns development-council money could become campaign cash; World Bank review coming",
+      "text": "Arévalo said the Congress-approved (and vetoed) 2027 budget multiplied allocations to the Consejos Departamentales de Desarrollo (Codede, departmental development councils) about fivefold over the government's proposal, beyond any capacity to execute, and could be used for electoral ends. He said the original plan concentrated extra Codede money on water and sanitation, and announced an independent World Bank assessment of public works executed through the councils, due in March 2027, plus citizen-oversight portals built with civil society.",
+      "why": "Codede public works are a long-standing corruption channel; a World Bank diagnostic before the June 2027 vote gives donors and oversight bodies a shared reference point on local investment and water and sanitation.",
+      "url": "https://www.infobae.com/guatemala/2026/12/21/el-presidente-arevalo-advierte-sobre-el-uso-electoral-de-los-fondos-de-desarrollo-en-2027-y-anuncia-estudio-del-banco-mundial/"
+     },
+     {
+      "by": "Orson",
+      "h": "TSE proposes a single US voter roll for 2027",
+      "text": "The Tribunal Supremo Electoral (TSE, Supreme Electoral Tribunal) is proposing a single roll for Guatemalans registered in the United States, so a voter registered in Florida could vote in New York in the 2027 general election. A technology platform to identify voters and prevent double voting is in development; the list of US cities with polling sites will come with the official election call.",
+      "why": "Diaspora voting is a large and growing pool (about 1.4 million undocumented Guatemalans in the US by ECLAC's estimate) and a test of TSE logistics ahead of the 27 June 2027 first round.",
+      "url": "https://canalantigua.tv/2026/12/21/tse-propone-padron-unico-para-votar-en-ee-uu-en-2027/"
+     },
+     {
+      "by": "Orson",
+      "h": "Prosecutors under threat; Interior Ministry vague on protection",
+      "text": "The Ministerio de Gobernación (Mingob, Interior Ministry) said it has protocols to assess risk and protect Ministerio Público (MP, Public Prosecutor's Office) prosecutors after the MP warned of possible attacks on staff leading high-impact cases, but did not say what measures are in place. Security analyst Francisco Quezada urged tighter coordination between security and justice institutions.",
+      "why": "Prosecutor safety is a bellwether for the post-2026 reset at the MP and for rule-of-law programming heading into the election.",
+      "url": "https://www.soy502.com/articulo/gobernacion-asegura-protegera-fiscales-mp-102052"
+     },
+     {
+      "by": "Orson",
+      "h": "Cantel prison shooting: six dead, weapons found inside",
+      "text": "The MP confirmed six inmates died in a shooting at the Granja Penal de Cantel (Quetzaltenango), including a Mexican national linked to the former Los Zetas cartel, and reported weapons and 12 pieces of evidence recovered. Official figures came hours late, with little comment from the Sistema Penitenciario (prison system) or the Policía Nacional Civil (PNC, National Civil Police).",
+      "why": "Prison control is a core weakness in the government's security strategy and a recurrent flashpoint during states of siege.",
+      "url": "https://www.infobae.com/guatemala/2026/12/21/seis-muertos-12-indicios-y-armas-halladas-dentro-de-penal-en-guatemala-lo-que-revelo-el-ministerio-publico-tras-el-motin-en-cantel/"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Trump invites 'Shield of the Americas' leaders to Mar-a-Lago, 29 December",
+      "text": "The White House has invited leaders of the Shield of the Americas, its regional anti-cartel and anti-China security alliance, to a dinner at Mar-a-Lago on 29 December. Invitations went to Argentina, Bolivia, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guyana, Honduras, Panama, Paraguay, Peru, the Dominican Republic and Trinidad and Tobago. Guatemala and Mexico are not on the list Infobae obtained.",
+      "why": "Maps Washington's inner circle in the hemisphere; Guatemala's absence alongside its neighbours El Salvador and Honduras is notable.",
+      "url": "https://www.infobae.com/politica/2026/12/22/donald-trump-invito-a-javier-milei-a-una-cena-del-escudo-de-las-americas-que-se-servira-en-mar-a-lago/"
+     },
+     {
+      "by": "Orson",
+      "h": "Venezuela: OAS offers election help; opposition sees a vote in late 2027",
+      "text": "Organization of American States (OAS) Secretary General Albert Ramdin said he offered María Corina Machado technical assistance and electoral observation, tied to appointing new National Electoral Council (CNE) and Supreme Court electoral chamber authorities. Opposition negotiator Dinorah Figuera said a presidential election is expected in the last quarter of 2027, with a new 32-member Supreme Court (TSJ) to be formed in January. Foro Penal counts 1,562 releases in 2026 and 94 political prisoners still held.",
+      "why": "The transition's electoral calendar is taking shape; observation and electoral-authority appointments are where partners like Canada can engage.",
+      "url": "https://noticiasvenevision.com/noticias/politica/oea-ofrece-a-maria-corina-machado-asistencia-tecnica-y-observacion-para-futuras-elecciones-en-venezuela"
+     },
+     {
+      "by": "Orson",
+      "h": "Cuba: US congressman forecasts Venezuela-style measures",
+      "text": "Republican Representative Michael McCaul, former chair of the House Foreign Affairs Committee, said the US could take action against Cuba comparable to what it did in Venezuela 'in the near future', linking it to the federal indictment of Raúl Castro over the 1996 Brothers to the Rescue shootdown, without giving dates or specifics. He said any act of war should involve Congress. Democrats accused the administration of plotting a military operation.",
+      "why": "Escalation risk around Cuba would hit regional migration, Canadian travellers and investment, and hemispheric diplomacy.",
+      "url": "https://www.infobae.com/cuba/2026/12/22/el-congresista-michael-mccaul-anticipa-medidas-de-estados-unidos-contra-cuba-comparables-a-las-aplicadas-en-venezuela/"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Carney: US trade deal 'almost there' as 50% auto tariff looms 1 January",
+      "text": "Prime Minister Mark Carney says Canada and the US are 'almost there' on a trade deal and he expects to work on it over the Christmas break. President Trump's threatened increase from 25% to 50% on Canadian cars, trucks and parts is set for 1 January but no executive order has been signed. Carney said a tariff that steep would mean Americans 'shooting themselves in the foot'.",
+      "why": "The auto file is the centre of gravity for Canada-US relations and the backdrop to every other trade diversification move.",
+      "url": "https://money.ca/news/economy/carney-trump-auto-tariff-trade-deal-canada"
+     },
+     {
+      "by": "Orson",
+      "h": "State funeral for Paul Martin set for 30 January",
+      "text": "Carney announced a state funeral for former Prime Minister Paul Martin on 30 January 2027 in Ottawa, preceded by a lying-in-state. The release credits Martin, Finance Minister 1993 to 2002 and Canada's 21st Prime Minister, with restoring fiscal balance, securing the Canada Pension Plan and driving the creation of the G20. An online book of condolences is open.",
+      "why": "Martin's G20 legacy and his post-politics work on Indigenous education and Africa are likely to frame tributes in the international community.",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/21/prime-minister-carney-announces-state-funeral-right-honourable-paul"
+     },
+     {
+      "by": "Orson",
+      "h": "IMF sees Canadian growth picking up in 2027",
+      "text": "Finance Minister François-Philippe Champagne welcomed the International Monetary Fund's (IMF) assessment, which projects Canadian growth accelerating from 1.3% in 2026 to 1.7% in 2027 and around 2% per year from 2028.",
+      "why": "A modest upgrade that underpins the government's investment agenda while the US tariff fight continues.",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-welcomes-imf-recognition-of-canadas-economic-resilience-and-investment-agenda.html"
+     },
+     {
+      "by": "Orson",
+      "h": "North Star: law firm reads the aid chapter as restraint plus investment tools",
+      "text": "A McCarthy Tétrault analysis of North Star, Canada's new foreign policy, says it reshapes international assistance through fiscal restraint and investment-based tools: mutually beneficial partnerships (including for-profit partners and multilateral development banks), collective action on climate and global health, and humanitarian response. It notes multi-year cuts to the International Assistance Envelope announced in Budget 2025, more effort through development finance and guarantees, and $2 billion in new capital for FinDev Canada beginning in 2027.",
+      "why": "Another reading of North Star that puts development finance, not grants, at the centre; still no standalone international assistance policy.",
+      "url": "https://www.mccarthy.ca/en/insights/blogs/terms-trade/north-star-key-international-trade-and-investment-highlights-of-canada-s-new-foreign-policy"
+     },
+     {
+      "by": "Orson",
+      "h": "Deputy-level shuffle: new Competition Commissioner, FINTRAC head, Chief Statistician",
+      "text": "Carney announced senior public service changes: Isabelle T. Jacques becomes Commissioner of Competition (11 January), Jean-François Fortin becomes Director of the Financial Transactions and Reports Analysis Centre (FINTRAC, 4 January), Natasha Kim becomes Deputy Minister for Women and Gender Equality (4 January), and IMF statistics official James Tebrake becomes Chief Statistician (1 April 2027).",
+      "why": "New leadership at FINTRAC (anti-money laundering) and Women and Gender Equality touches illicit finance and gender files that run through international work.",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/21/prime-minister-carney-announces-changes-senior-ranks-public-service"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "title": "Morning Dispatch",
   "sections": [
