@@ -1,5 +1,96 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "Christmas Eve: Washington pulls visas from 20 Guatemalan politicians",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "US revokes visas of 20 Guatemalan politicians, including four presidential hopefuls",
+      "text": "The US State Department revoked or denied visas to 4 presidential aspirants (Sandra Torres, UNE; Carlos Pineda, Servir; Nery Ramos, Firmes; Roberto Arzú García-Granados, Fuerza), 8 members of Congress and 8 mayors, citing drug-trafficking links and illicit campaign finance. Deputy Secretary Christopher Landau: 'we do not welcome those who threaten our country's security.'",
+      "why": "About a month before the official call for the June 2027 general elections, Washington has framed the campaign around narcopolitics and pre-sorted part of the field.",
+      "url": "https://www.prensalibre.com/guatemala/politica/estados-unidos-retira-visas-a-20-guatemaltecos-incluidos-diputados-y-aspirantes-a-candidaturas-presidenciales/"
+     },
+     {
+      "by": "Orson",
+      "h": "Arévalo decrees 8% minimum-wage rise for 2027; business chambers object",
+      "text": "After the tripartite National Wage Commission failed to agree, the Executive set +8% (non-agricultural) and +6% (agriculture, export, maquila) from 1 January. CIG, AGEXPORT and CACIF say it exceeds the government's own 4–7% range; informality stands at 64.9% of the employed (INE, Q1 2026).",
+      "why": "A government-versus-private-sector clash heading into an election year, layered on a 10% US tariff on non-exempt exports.",
+      "url": "https://www.infobae.com/guatemala/2026/12/23/camaras-empresariales-rechazan-el-aumento-al-salario-minimo-decretado-para-2027-en-guatemala-y-alertan-sobre-el-empleo-formal/"
+     },
+     {
+      "by": "Orson",
+      "h": "Killings at Cantel prison; violence continues in Escuintla under the state of siege",
+      "text": "Six to seven inmates were killed at the Granja Penal de Cantel, including Mexican ex-Zetas convicted of murdering a prosecutor; the prison system says there was no riot. Escuintla, added to the state of siege on 14 December, saw another on-camera killing on 22 December.",
+      "why": "Early tests of the government's state-of-siege security strategy.",
+      "url": "https://www.infobae.com/guatemala/2026/12/23/otro-mexicano-de-los-zetas-asesinado-en-cantel-estaba-condenado-por-la-decapitacion-y-desmembramiento-de-un-fiscal-del-ministerio-publico/"
+     },
+     {
+      "by": "Orson",
+      "h": "New national anti-trafficking policy, 2026–2040",
+      "text": "The Executive formalised the Política Pública contra la Trata de Personas, led by SVET (the secretariat against sexual violence, exploitation and trafficking).",
+      "why": "A fourteen-year policy framework for prevention, detection and victim care, and an anchor for international cooperation.",
+      "url": "https://agn.gt/guatemala-cuenta-con-nueva-politica-publica-contra-la-trata-de-personas-2026-2040"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Venezuela's bishops call for release of all political prisoners",
+      "text": "After interim leader Delcy Rodríguez's December pardon, rights group JEP counts at least 103 political prisoners still held.",
+      "why": "A marker of how far the post-Maduro transition has actually gone.",
+      "url": "https://www.ilpoliticoweb.it/en/venezuela-bishops-political-prisoners-christmas/"
+     },
+     {
+      "by": "Orson",
+      "h": "Sheinbaum condemns deaths of Mexicans in ICE custody",
+      "text": "The toll of Mexicans who died in ICE custody or during raids reaches 19; Mexico has filed complaints with US state prosecutors.",
+      "why": "Migration enforcement remains the region's sharpest bilateral irritant with Washington.",
+      "url": "https://www.newsweek.com/claudia-sheinbaum-condemns-ice-treatment-mexicans-death-toll-rises-12860029"
+     },
+     {
+      "by": "Orson",
+      "h": "Op-ed: '2026 was China's worst year in Latin America'",
+      "text": "The Hill argues the US regained ground: Venezuela's military realignment, Argentina's brake on Chinese 5G, Honduras freezing its China FTA.",
+      "why": "Opinion with a clear tilt, but it maps the alignment shifts Central America is navigating.",
+      "url": "https://thehill.com/opinion/national-security/6297181-us-reclaims-americas-influence/"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Russian drone strike damages building housing Canadian diplomatic staff in Kyiv",
+      "text": "All Canadian personnel are safe. Minister Anita Anand called the strikes 'reprehensible' and said Canada will summon the Russian ambassador.",
+      "why": "A direct hit on Canadian diplomatic accommodation, on the eve of Ukraine's Christmas ceasefire.",
+      "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926"
+     },
+     {
+      "by": "Orson",
+      "h": "Le Monde: 2026 was the year Carney earned international recognition",
+      "text": "A year-in-review from the Davos speech to his positioning as a counterweight to Trump.",
+      "why": "The frame European capitals carry into 2027.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/24/mark-carney-2026-the-year-canada-s-prime-minister-earned-international-recognition_6811708_4.html"
+     },
+     {
+      "by": "Orson",
+      "h": "Canada–India CEPA read as a diplomatic reset",
+      "text": "Commentary on the Comprehensive Economic Partnership Agreement concluded in Ottawa on 12 December stresses the political reset as much as market access.",
+      "why": "Diversification in practice.",
+      "url": "https://indicanews.com/canada-india-trade-pact-signals-diplomatic-reset-and-new-economic-opportunities/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "title": "Morning Dispatch",
   "sections": [
