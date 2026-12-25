@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "Christmas Day: visa fallout, Canada's cash run, Bukele in Haiti",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "US visa measures against 20 politicians: reactions and regional echo",
+      "text": "Regional outlets amplified Washington's revocation or denial of visas for 4 presidential aspirants, 8 deputies and 8 mayors. UNE said it does not know the reasons for the measures against Sandra Torres and deputy José Inés Castillo; others say they will seek explanations.",
+      "why": "Visa measures are not charges or disqualifications, but they set 'narcopolitics' as the frame of the 2027 race ahead of candidate registration.",
+      "url": "https://www.soy502.com/articulo/asi-responden-algunos-politicos-sancionados-estados-unidos-101962"
+     },
+     {
+      "by": "Orson",
+      "h": "CONRED urges a safe Christmas",
+      "text": "The disaster-reduction agency called for responsible use of fireworks and home safety measures over the holiday; a minor magnitude 3.3 tremor was recorded on 24 December.",
+      "why": "Seasonal public-safety messaging; fireworks injuries peak on 24–25 December.",
+      "url": "https://www.prensalibre.com/ahora/guatemala/comunitario/conred-llama-a-celebrar-la-navidad-con-seguridad/"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "El Salvador rotates troops in Haiti; six dead, four missing",
+      "text": "President Bukele said on 23 December that 293 of the roughly 2,500 Salvadoran soldiers fighting gangs in Haiti will return home and be replaced by volunteers. Six soldiers have died and four Air Force technicians remain missing amid growing UN scrutiny.",
+      "why": "Central America is now supplying frontline forces in Haiti, extending Bukele's security model beyond El Salvador.",
+      "url": "https://www.latintimes.com/el-salvador-replaces-soldiers-haiti-mission-603386"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Cyber-preparedness advice prompts cash demand; some branches run short",
+      "text": "After the Canadian Centre for Cyber Security's 15 December checklist advised keeping emergency cash in small bills, some branches limited withdrawals. The Bank of Canada says it has adequate cash; Prime Minister Carney says the advice is about preparedness, not an imminent attack.",
+      "why": "A test of public communication on AI-enabled cyber risk to payment systems.",
+      "url": "https://www.bbc.com/news/articles/cm5yyxqy7nrwo"
+     },
+     {
+      "by": "Orson",
+      "h": "Carney's Christmas message: 'stronger together'",
+      "text": "The Prime Minister's message centred on compassion, affordability and unity after a year of trade conflict with the United States and diversification toward the EU.",
+      "why": "Sets the domestic tone heading into 2027.",
+      "url": "https://www.cbc.ca/news/canada/carney-christmas-message-9.7474801"
+     },
+     {
+      "by": "Orson",
+      "h": "$10B in Arctic military base upgrades advance",
+      "text": "Ottawa is soliciting about $5 billion in construction at the Inuvik forward operating base, with a similar Yellowknife tender targeted for summer 2027; initial capability is targeted for 2035–2040.",
+      "why": "Arctic sovereignty and defence infrastructure as a core security priority.",
+      "url": "https://www.ctvnews.ca/vancouver/article/canada-advances-10b-in-arctic-military-base-upgrades-in-nwt/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "title": "Christmas Eve: Washington pulls visas from 20 Guatemalan politicians",
   "sections": [
