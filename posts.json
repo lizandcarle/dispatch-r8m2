@@ -1,5 +1,96 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "Boxing Day: a prison bid, Cuba's hard year, a missile over Finland",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Mexican firm Gami Ingeniería bids for Guatemala's maximum-security prison contract",
+      "text": "Gami Ingeniería, builder of the Tren Maya section where a car derailed in March 2024, is among the bidders to build Guatemala's new high-security prison.",
+      "why": "The prison is a flagship of the government's security agenda; who builds it, and how well, will be watched.",
+      "url": "https://oem.com.mx/elsoldemexico/mexico/empresa-consentida-de-la-4t-compite-por-contrato-millonario-para-construir-carcel-de-alta-seguridad-en-guatemala-33728282"
+     },
+     {
+      "by": "Orson",
+      "h": "Guatemalan family among 13 dead in Chiapas road crash",
+      "text": "Mexican authorities are investigating a crash in a municipality bordering Guatemala that killed 13 people, five of them Guatemalan.",
+      "why": "Cross-border road safety and consular support in the border region.",
+      "url": "https://www.prensalibre.com/guatemala/comunitario/accidente-de-transito-en-chiapas-deja-13-fallecidos-entre-ellos-una-familia-guatemalteca/"
+     },
+     {
+      "by": "Orson",
+      "h": "Peace Accords turn 30 on 29 December",
+      "text": "Prensa Libre's editorial marks the coming 30th anniversary of the 1996 Firm and Lasting Peace Accords between the government and the guerrilla.",
+      "why": "Expect commemorations and stock-taking on which commitments remain unmet.",
+      "url": "https://www.prensalibre.com/opinion/editorial/a-30-anos-de-la-firma-de-los-acuerdos-de-paz/"
+     },
+     {
+      "by": "Orson",
+      "h": "2027 elections could set the course of Guatemala–US relations",
+      "text": "Analysis: 2026 strengthened US cooperation and military support; the 2027 vote, already shaped by US visa measures against 20 politicians, could redirect it.",
+      "why": "Frames the campaign's foreign-policy stakes.",
+      "url": "https://www.prensalibre.com/guatemala/politica/elecciones-del-2027-pueden-marcar-el-rumbo-de-la-relacion-entre-guatemala-y-ee-uu/"
+     },
+     {
+      "by": "Orson",
+      "h": "China questions US reciprocal trade deals, including Guatemala's",
+      "text": "Beijing criticised the trade agreements Washington signed with several countries; Guatemala signed its Reciprocal Trade Agreement on 30 January 2026.",
+      "why": "Guatemala sits inside the US–China trade contest.",
+      "url": "https://www.prensalibre.com/economia/china-cuestiona-acuerdos-comerciales-entre-ee-uu-y-otros-paises-entre-estos-guatemala/"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Cubans end one of their hardest years under the US fuel blockade",
+      "text": "Blackouts of more than 30 hours, airlines pulling out and food lines; an economist citing ECLAC data says the economy contracted more than 11% in 2026. Residents voice fear of a US intervention.",
+      "why": "Humanitarian strain and rising US–Cuba tension in the Caribbean.",
+      "url": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
+     },
+     {
+      "by": "Orson",
+      "h": "FAA reroutes Miami arrivals for 'special operations'; Cuba link disputed",
+      "text": "International arrivals to Miami are routed offshore until 9 PM ET on 26 December, as a US Navy warship was filmed off Cuba's north coast. Flight trackers attribute the routing to a VIP restriction, not Cuba.",
+      "why": "Watch for confirmation either way.",
+      "url": "https://www.turkiyetoday.com/world/faa-reroutes-florida-flights-for-special-operations-as-us-warship-nears-cuba-3235261"
+     },
+     {
+      "by": "Orson",
+      "h": "Mexico: driver tried after 200+ migrants found hidden in a trailer in Tabasco",
+      "text": "A federal judge ordered pretrial detention for the driver after cries for help were heard from the semi-trailer.",
+      "why": "Smuggling on the Guatemala–Mexico corridor remains deadly.",
+      "url": "https://www.infobae.com/mexico/2026/12/25/llevan-a-juicio-al-conductor-de-un-camion-por-transportar-ocultos-a-mas-de-200-migrantes-en-tabasco/"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Carney condemns 'highly likely' Russian cruise missile in Finnish airspace",
+      "text": "The missile was shot down over central Finland. Canada joined NATO and European allies in resolving to defend the alliance's eastern flank and Ukraine.",
+      "why": "Escalation on NATO's border during a holiday ceasefire period.",
+      "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885"
+     },
+     {
+      "by": "Orson",
+      "h": "Carney's Christmas message stresses unity and service",
+      "text": "The Prime Minister highlighted national unity and service in his Christmas message.",
+      "why": "Tone-setting as the trade fight with the US continues.",
+      "url": "https://globalnews.ca/news/12202772/mark-carney-christmas-message-2026/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "title": "Christmas Day: visa fallout, Canada's cash run, Bukele in Haiti",
   "sections": [
