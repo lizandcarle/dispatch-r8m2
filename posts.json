@@ -1,5 +1,89 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Sunday: a running mate walks, a budget back in court, Cuba on edge",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Mario Méndez quits as Sandra Torres' running mate after US visa restrictions",
+      "text": "Méndez, expected to join the UNE (National Unity of Hope) presidential ticket for 2027, withdrew before the party's planned proclamation, after the US restricted visas for Torres among 20 politicians.",
+      "why": "First visible political fallout of the visa measures, a month before the election is formally called.",
+      "url": "https://republica.com/politica/mario-mendez-deja-a-torres-tras-retiro-de-visa-de-ee-uu-por-senalamientos-de-narcopolitica-20001226115600"
+     },
+     {
+      "by": "Orson",
+      "h": "Constitutional Court admits new challenge to the 2027 budget",
+      "text": "The CC gave Congress 48 hours to respond to an amparo arguing the single debate that approved the budget lacked discussion. Earlier challenges were rejected on 21 December. The decree passed with 117 votes in favour and includes cuts to health and education; President Arévalo vetoed it on 18 December over inconsistent allocations.",
+      "why": "Keeps the 2027 budget in legal limbo heading into the new year.",
+      "url": "https://www.prensalibre.com/guatemala/justicia/cc-da-tramite-a-nuevo-amparo-contra-el-presupuesto-2027-y-concede-48-horas-al-congreso-para-responder-breaking/"
+     },
+     {
+      "by": "Orson",
+      "h": "Christmas: 2,200+ emergencies, 8 dead, 96 injured",
+      "text": "Fire services attended more than 2,200 emergencies over Christmas, with deaths and injuries from road crashes and violence.",
+      "why": "Holiday safety baseline.",
+      "url": "https://www.prensalibre.com/guatemala/justicia/navidad-en-guatemala-mas-de-2-mil-200-emergencias-ocho-muertos-y-96-heridos-en-accidentes-de-transito-y-hechos-de-violencia/"
+     },
+     {
+      "by": "Orson",
+      "h": "Guatemala's 2027 public holidays and long weekends",
+      "text": "Prensa Libre lists the 2027 holidays and long weekends.",
+      "why": "Planning reference.",
+      "url": "https://www.prensalibre.com/vida/asuetos-y-feriados-del-2027-en-guatemala-estas-son-las-fechas-de-descanso-y-los-fines-de-semana-largos-del-ano/"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Cuba: Trump reviewing military action as US forces gather",
+      "text": "A US amphibious ship was filmed off Cuba, Marines are reported at Guantánamo, and US lawmakers are warning about the use of force.",
+      "why": "Risk of escalation in the Caribbean.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios"
+     },
+     {
+      "by": "Orson",
+      "h": "Dominican Republic seizes 70,000 gallons of diesel bound for Cuba",
+      "text": "Authorities seized the fuel from a ship heading to Cuba amid the US energy blockade.",
+      "why": "Regional enforcement of the blockade is widening.",
+      "url": "https://www.local10.com/news/world/2026/12/26/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/"
+     },
+     {
+      "by": "Orson",
+      "h": "Mexico's Interoceanic Train passenger service delayed to mid-2027",
+      "text": "The government adjusted the timetable after a safety audit.",
+      "why": "Major regional infrastructure project slips.",
+      "url": "https://www.debate.com.mx/politica/tren-interoceanico-fija-regreso-de-pasajeros-para-mediados-de-2027-que-falta-20261226-0126.html"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Poll: 55% of Canadians would delay a US trade deal until Trump leaves office",
+      "text": "An Ipsos poll shows majority support for waiting rather than rushing a deal.",
+      "why": "Public backing for a slower approach as the 1 January auto tariff deadline arrives.",
+      "url": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/"
+     },
+     {
+      "by": "Orson",
+      "h": "Carney to appear on 22 Minutes New Year's Eve special",
+      "text": "The Prime Minister will feature on the CBC sketch show's year-end special.",
+      "why": "Soft-power moment after a year of Canada–US tension.",
+      "url": "https://www.thestar.com/entertainment/television/this-hour-has-22-minutes-soared-amid-canada-u-s-tensions-its-new-gen-stars-reflect-on-a-banner-year/article_dd259c45-741c-4f8b-8208-135638ed35de.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "title": "Boxing Day: a prison bid, Cuba's hard year, a missile over Finland",
   "sections": [
