@@ -1,5 +1,89 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "Monday: the US strikes Cuba",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Comunidad Elefante proclaims Hugo Peña and Luis Rubio for 2027",
+      "text": "The party's National Assembly named Peña for president and Rubio for vice-president.",
+      "why": "The 2027 field continues to take shape.",
+      "url": "https://www.prensalibre.com/guatemala/politica/comunidad-elefante-proclama-a-su-binomio-presidencial-con-miras-a-las-elecciones-2027/"
+     },
+     {
+      "by": "Orson",
+      "h": "Santa Ana Huista mayor denies links after US visa restriction",
+      "text": "Mayor Filomeno Hernández Herrera (Huehuetenango) denies ties to criminal structures and says he does not know why he was named.",
+      "why": "Local fallout from the US visa measures against 20 politicians.",
+      "url": "https://www.prensalibre.com/ahora/guatemala/politica/alcalde-de-santa-ana-huista-se-pronuncia-tras-restriccion-de-visas-de-ee-uu/"
+     },
+     {
+      "by": "Orson",
+      "h": "Interior Ministry: 3,000+ police and 287 prison guards added in 2026",
+      "text": "Minister Marco Antonio Villeda Sandoval highlighted security staffing growth.",
+      "why": "Security capacity figures heading into an election year.",
+      "url": "https://www.prensalibre.com/ahora/guatemala/politica/mingob-destaca-incorporacion-de-mas-de-3-mil-policias-y-287-guardias-penitenciarios-en-2026/"
+     },
+     {
+      "by": "Orson",
+      "h": "Peace Accords at 30 (29 December)",
+      "text": "Prensa Libre reviews three decades since the accords: returned refugees, new institutions, the Fiscal Pact and pending reforms.",
+      "why": "Anniversary stock-take.",
+      "url": "https://www.prensalibre.com/guatemala/comunitario/30-anos-acuerdos-de-paz-guatemala/"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "US strikes military targets in Havana",
+      "text": "US F-35s hit four warehouse units at a military facility and naval shipyard in the Port of Havana around 3 a.m. Cuban time. President Trump said the strike eliminated Cuba's 'offensive drone and missile program'; Defense Secretary Hegseth warned retaliation would meet 'overwhelming force'. US officials told Havana no further strikes are planned unless Cuba retaliates. It is the first US attack on Cuba since 1961.",
+      "why": "A major escalation in the Caribbean with regional, consular and legal implications.",
+      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+     },
+     {
+      "by": "Orson",
+      "h": "Trump says Cuba is 'ready to talk' after the strike",
+      "text": "In a phone interview with Politico an hour after the strike, Trump said the Cuban government was 'ready to talk... badly'.",
+      "why": "Signals coercive diplomacy rather than a sustained campaign, for now.",
+      "url": "https://www.politico.com/news/2026/12/28/trump-says-cuba-is-ready-to-talk-following-u-s-military-strikes-01228210"
+     },
+     {
+      "by": "Orson",
+      "h": "First reactions: legality questioned in Congress, concern in Europe",
+      "text": "Sen. Mike Lee asked why no congressional authorization was sought; Rep. Pramila Jayapal called the strikes illegal; Italy's foreign minister Antonio Tajani hoped for no escalation.",
+      "why": "Early indicator of the domestic and allied response.",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-28/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Anand (before the strike) urges a diplomatic resolution on Cuba",
+      "text": "On Sunday Foreign Affairs Minister Anita Anand called on all parties to reach a diplomatic resolution respecting international law and state sovereignty, urged Havana to reform, noted $13.5 million in Canadian development and humanitarian aid since February 2026, and advised against non-essential travel.",
+      "why": "Sets Canada's baseline position going into the post-strike response.",
+      "url": "https://globalnews.ca/news/12207789/cuba-us-tensions-canada-response/"
+     },
+     {
+      "by": "Orson",
+      "h": "How Carney's foreign travel became a political issue in 2026",
+      "text": "The Canadian Press reviews criticism of the Prime Minister's frequent trips abroad.",
+      "why": "Domestic context for Canada's international agenda.",
+      "url": "https://toronto.citynews.ca/2026/12/27/how-prime-minister-carneys-frequent-foreign-travel-became-a-political-issue-in-2026/"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "title": "Sunday: a running mate walks, a budget back in court, Cuba on edge",
   "sections": [
