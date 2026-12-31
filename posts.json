@@ -1,5 +1,82 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "Election money locked; the hemisphere splits",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "TSE funded for 2027 despite budget veto",
+      "text": "Minfin transferred Q1,681m in December; TSE has Q2,181m for the 2027 elections, mostly from unspent 2026 funds.",
+      "why": "Election insulated from the budget fight.",
+      "url": "https://republica.com/actualidad/tse-recibe-mas-de-gtq-2000m-para-las-elecciones-de-2027-20261230162200"
+     },
+     {
+      "by": "Orson",
+      "h": "Teacher salaries frozen for 2027",
+      "text": "Acuerdo Gubernativo 257-2026 keeps August 2026 levels; ~8.3% cumulative vs STEG's 15% demand.",
+      "why": "Election-year protest risk.",
+      "url": "https://lahora.gt/nacionales/kjordan/2026/12/30/salarios-del-magisterio-para-2027-mantienen-alza-acumulada-de-8-3-lejos-del-15-que-exigio-el-steg-now"
+     },
+     {
+      "by": "Orson",
+      "h": "Prison jammer tender slips to 2027",
+      "text": "Mingob finished bases; publication next year.",
+      "why": "Prison-run extortion.",
+      "url": "https://lahora.gt/nacionales/kjordan/2026/12/30/gobernacion-finaliza-bases-para-licitar-bloqueadores-de-senal-pero-publicacion-queda-para-2027-now"
+     },
+     {
+      "by": "Orson",
+      "h": "Santa Rosa quake swarm",
+      "text": "Insivumeh: 147 small quakes since 1 Dec, two felt.",
+      "why": "",
+      "url": "https://prensalibre.com/guatemala/comunitario/repuntan-los-temblores-en-santa-rosa-y-ya-suman-147-desde-el-1-de-diciembre-breaking"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Escudo de las Américas declaration on Cuba",
+      "text": "Bukele, Milei, Abinader, Ali, Mulino, Paz, Persad-Bissessar back US security concerns at Mar-a-Lago.",
+      "why": "Hemisphere splitting into blocs.",
+      "url": "https://prensalibre.com/internacional/presidente-donald-trump-junto-con-las-naciones-del-escudo-de-las-americas-firma-una-declaracion-conjunta-sobre-cuba-breaking"
+     },
+     {
+      "by": "Orson",
+      "h": "Noboa calls Cuba a dictatorship",
+      "text": "Ecuador, Bolivia, Costa Rica harden rhetoric.",
+      "why": "",
+      "url": "https://www.ilpoliticoweb.it/en/cuba-dictatorship-noboa-latin-america-colombia-eln/"
+     }
+    ]
+   },
+   {
+    "name": "🍁 Canada / Global Affairs",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Anand: diplomacy first on Cuba",
+      "text": "Call with Rubio; cites UN Charter Art. 2; Cuban-led peaceful transition; talks with OAS SG on de-escalation.",
+      "why": "",
+      "url": "https://abc.com.py/internacionales/2026/12/31/canada-pide-priorizar-la-diplomacia-y-evitar-nuevas-acciones-militares-de-eeuu-contra-cuba"
+     },
+     {
+      "by": "Orson",
+      "h": "Anand condemns Russian strike on Ukraine",
+      "text": "Reaffirms ~$350m air-defence interceptors.",
+      "why": "",
+      "url": "https://canada.ca/en/global-affairs/news/2026/12/minister-anand-condemns-russias-latest-attack-on-ukraine.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "title": "Peace at 30, Cuba at the UN",
   "sections": [
