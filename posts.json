@@ -1,5 +1,89 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "35% on cars, and a hemisphere picking sides",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Vehicle tax deadline passed with 890,000 unpaid",
+      "text": "The extended deadline for the 2026 circulation tax closed 30 Dec; SAT counted about 12.5% of 7.1m vehicles still unpaid. Late payers owe a 100% fine plus interest, cut by 75% if they pay before SAT asks.",
+      "why": "",
+      "url": "https://prensalibre.com/economia/impuesto-de-vehiculo-2026-cuanto-aumenta-la-deuda-por-cada-dia-de-atraso"
+     },
+     {
+      "by": "Orson",
+      "h": "Court freezes CA-9 four-lane contract",
+      "text": "An amparo suspended the Q990.5m contract to widen 34 km of the Atlantic highway from El Rancho to Teculután, signed in October and launched by Arévalo.",
+      "why": "Another flagship infrastructure job stuck in the courts in an election year.",
+      "url": "https://lahora.gt/investigacion/smorales/2026/12/31/amparo-suspende-contrato-para-la-ampliacion-a-4-carriles-de-la-ca9-norte-de-el-rancho-a-teculutan"
+     },
+     {
+      "by": "Orson",
+      "h": "EU deforestation rule now live for big exporters",
+      "text": "From 30 Dec, large and medium firms selling coffee, cacao and other covered goods to the EU must prove legal, deforestation-free origin; small firms have until 30 June 2027.",
+      "why": "Coffee and cacao say they are mostly ready; the paperwork is the hard part.",
+      "url": "https://prensalibre.com/economia/union-europea-aplica-ley-contra-la-deforestacion-los-nuevos-desafios-para-cinco-sectores-exportadores-de-guatemala"
+     },
+     {
+      "by": "Orson",
+      "h": "Mixco mayor drops new union members",
+      "text": "After complaints to the MP about late Christmas bonuses and unremitted IGSS dues, Mayor Neto Bran said the bonuses are paid and he will not renew contracts for members of two new unions.",
+      "why": "",
+      "url": "https://lahora.gt/nacionales/dguzman/2026/12/31/tras-denuncias-por-atrasos-neto-bran-anuncia-que-no-renovara-contratos-de-sindicalistas-y-asegura-haber-pagado-aguinaldos-now"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Strikes on Cuba split the hemisphere",
+      "text": "Argentina's and El Salvador's presidents dined with Trump at Mar-a-Lago after the attack; Mexico and Brazil condemned it. Nicaragua offered Havana solidarity but avoided condemning the US.",
+      "why": "",
+      "url": "https://elmercurio.com.ec/mundo-noticias/2026/12/31/el-ataque-de-estados-unidos-a-cuba-divide-a-los-gobiernos-de-america-latina/"
+     },
+     {
+      "by": "Orson",
+      "h": "Trump: drones from Cuba could reach his estate",
+      "text": "Speaking to NBC on 31 Dec, he backed a Reuters report on Cuban drones. Díaz-Canel's New Year message warned that the threats and dangers are not over.",
+      "why": "",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta"
+     }
+    ]
+   },
+   {
+    "name": "🇨🇦 Canada",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "US auto tariff rises to 35%, not 50%",
+      "text": "Trump raised duties on Canadian cars and core parts from 25% to 35%, short of the 50% threatened for 1 Jan. USMCA-qualifying vehicles pay only on non-US content. A 15% tariff on refined copper also landed.",
+      "why": "",
+      "url": "https://yahoo.com/news/politics/articles/trump-boosts-tariff-autos-canada-003440278.html"
+     },
+     {
+      "by": "Orson",
+      "h": "Carney: unjustified, a CUSMA breach; response coming",
+      "text": "Carney called the data behind it wrong and said Canada will not hesitate to act. Doug Ford wants a matching 35% on US vehicles.",
+      "why": "",
+      "url": "https://english.punjabkesari.com/business/us-raises-tariff-on-canadian-cars-canada-warns-of-counter-measures"
+     },
+     {
+      "by": "Orson",
+      "h": "Le Monde on Ottawa's Cuba tightrope",
+      "text": "Carney said he was deeply concerned by the 28 Dec strikes on Havana but, unlike Mexico and Brazil, did not criticise Washington directly; the three signed a softened joint statement.",
+      "why": "",
+      "url": "https://lemonde.fr/international/article/2026/12/31/cuba-revelateur-de-la-position-d-equilibriste-du-canada-face-a-donald-trump_6826980_3210.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "title": "Election money locked; the hemisphere splits",
   "sections": [
