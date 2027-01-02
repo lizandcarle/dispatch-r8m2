@@ -1,5 +1,96 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "A signed tariff, an unsigned date",
+  "sections": [
+   {
+    "name": "🇬🇹 Guatemala",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "Arévalo's first 2027 trip: Lula's inauguration",
+      "text": "He flies to Brazil Sunday.",
+      "why": "Leaning on the regional centre-left while Washington strikes Cuba.",
+      "url": "https://www.prensa-latina.cu/2027/01/01/presidente-de-guatemala-viajara-a-brasil-para-asuncion-de-lula/"
+     },
+     {
+      "by": "Orson",
+      "h": "Minimum wage up 6-8% from 1 Jan",
+      "text": "Across the three productive sectors.",
+      "why": "Same week teacher salaries were frozen.",
+      "url": "https://www.prensalibre.com/economia/salario-minimo-2027-en-guatemala-cuanto-aumento-y-cuanto-ganaran-los-trabajadores-desde-enero/"
+     },
+     {
+      "by": "Orson",
+      "h": "Education International condemns raid on STEG",
+      "text": "The 17 Dec raid on Joviel Acevedo's teachers' union HQ, after a reported arrest warrant.",
+      "why": "The union is both target and protest engine in an election year.",
+      "url": "https://lahora.gt/nacionales/ralvarado/2027/01/01/federacion-sindical-se-pronuncia-por-allanamiento-en-sede-del-steg-de-joviel-acevedo-now/"
+     },
+     {
+      "by": "Orson",
+      "h": "Q19bn+ in government contracts in 2026",
+      "text": "Top ten awards are nearly a quarter of the total.",
+      "why": "Fuel for the budget-execution fight.",
+      "url": "https://www.soy502.com/articulo/gobierno-mas-q19000-millones-contrataciones-2026-102052"
+     },
+     {
+      "by": "Orson",
+      "h": "SOSEP rations funds for 2027",
+      "text": "The First Lady's social works office will prioritise programme continuity.",
+      "why": "",
+      "url": "https://agn.gt/sosep-priorizara-recursos-para-garantizar-la-continuidad-de-sus-programas-sociales"
+     }
+    ]
+   },
+   {
+    "name": "🌎 Region",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "US intel: Nicaragua building drones with Chinese help",
+      "text": "Declassified four days after the Cuba strike.",
+      "why": "",
+      "url": "https://www.infobae.com/nicaragua/2027/01/01/inteligencia-de-estados-unidos-aseguro-que-nicaragua-desarrolla-drones-con-apoyo-de-china/"
+     },
+     {
+      "by": "Orson",
+      "h": "Cuba still on alert",
+      "text": "One injured; damage untallied.",
+      "why": "",
+      "url": "https://cnnespanol.cnn.com/2027/01/01/latinoamerica/cuba-alerta-repaso-ataque-orix"
+     }
+    ]
+   },
+   {
+    "name": "🇨🇦 Canada",
+    "items": [
+     {
+      "by": "Orson",
+      "h": "35% auto tariff signed, start date unset",
+      "text": "It waits on a Commerce notice; Carney weighs a response.",
+      "why": "A window before it bites.",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+     },
+     {
+      "by": "Orson",
+      "h": "US intel: Cuban drones not a direct threat",
+      "text": "Letter to Congress says Havana accelerated its programme.",
+      "why": "Undercuts the estate-drone claim.",
+      "url": "https://cnnespanol.cnn.com/2027/01/01/eeuu/inteligencia-eeuu-drones-amenaza-cuba-trax"
+     },
+     {
+      "by": "Orson",
+      "h": "Communist Control Act revived against Cuba-linked groups",
+      "text": "Trump ordered investigation and enforcement.",
+      "why": "Could reach Canadian-linked NGOs or travel firms.",
+      "url": "https://voz.us/es/politica/270101/1001701/trump-ordena-investigar-y-aplicar-la-ley-de-control-comunista-contra-personas-y-organizaci.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "title": "35% on cars, and a hemisphere picking sides",
   "sections": [
